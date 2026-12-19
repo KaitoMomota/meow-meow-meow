@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76ed76e903ba1844e81813c8fa03abc1, type: 3}
+  m_Name: MeowSounds
+  m_EditorClassIdentifier: Assembly-CSharp::MeowMeow.SoundBank
+  sfxVolume: 1
+  uiVolume: 0.7
+  stingerVolume: 0.85
+  minDistance: 1.5
+  maxDistance: 22
+  duckLevel: 0.3
+  duckRelease: 1.4
+  entries:
+  - id: cat_step
+    clips:
+    - {fileID: 8300000, guid: 2473109fe4d6fce4cb9365095686eb39, type: 3}
+    - {fileID: 8300000, guid: a8d6e0a560b14c54bb991134726b0d4f, type: 3}
+    - {fileID: 8300000, guid: 4ce03c08b5c0fb2489ec23635e3df907, type: 3}
+    - {fileID: 8300000, guid: 8dbecd39b366b2041b933f0f5e72655b, type: 3}
+    volume: 0.5
+    pitch: {x: 1.05, y: 1.25}
+    category: 0
+    spatial: 1
+    minInterval: 0.01
+    duckMusic: 0
+  - id: owner_step
+    clips:
+    - {fileID: 8300000, guid: c89aa5e6c7ff40c479b29afd0dcb8a8e, type: 3}
+    - {fileID: 8300000, guid: 42cab78fd574e81438b2d449af6b39bd, type: 3}
+    - {fileID: 8300000, guid: 79afabea46d4d0241ae2ec607da856cc, type: 3}
+    volume: 0.8
+    pitch: {x: 0.82, y: 0.98}
+    category: 0
+    spatial: 1
+    minInterval: 0.25
+    duckMusic: 0
+  - id: tick
+    clips:
+    - {fileID: 8300000, guid: 5e50c0af8b18d4342a5fe755dd47c450, type: 3}
+    volume: 0.55
+    pitch: {x: 1, y: 1}
+    category: 2
+    spatial: 0
+    minInterval: 0.2
+    duckMusic: 0
+  - id: tock
+    clips:
+    - {fileID: 8300000, guid: 3526038dc7064724aa2b7193dd3a832c, type: 3}
+    volume: 0.55
+    pitch: {x: 1, y: 1}
+    category: 2
+    spatial: 0
+    minInterval: 0.2
+    duckMusic: 0
+  - id: life_lost
+    clips:
+    - {fileID: 8300000, guid: 80efa7b3b92a3eb48b1efd94c2498e6c, type: 3}
+    volume: 0.9
+    pitch: {x: 1, y: 1}
+    category: 2
+    spatial: 0
+    minInterval: 0.5
+    duckMusic: 1
+  - id: win
+    clips:
+    - {fileID: 8300000, guid: bd6bf13388e49ee45a80d8ebbc745385, type: 3}
+    volume: 0.9
+    pitch: {x: 1, y: 1}
+    category: 2
+    spatial: 0
+    minInterval: 1
+    duckMusic: 1
+  - id: lose
+    clips:
+    - {fileID: 8300000, guid: 53c4fba833414aa4eb3ad60d95c32c41, type: 3}
+    volume: 0.9
+    pitch: {x: 1, y: 1}
+    category: 2
+    spatial: 0
+    minInterval: 1
+    duckMusic: 1
+  - id: ui_hover
+    clips:
+    - {fileID: 8300000, guid: 49ca790a5653a9446b86ec3d718564ef, type: 3}
+    - {fileID: 8300000, guid: 004d07de1dd07f948976c33259fa6275, type: 3}
+    - {fileID: 8300000, guid: d903ce1d41e34ec49a1695e82d7daddf, type: 3}
+    volume: 0.45
+    pitch: {x: 0.95, y: 1.08}
+    category: 1
+    spatial: 0
+    minInterval: 0.04
+    duckMusic: 0
+  - id: ui_click
+    clips:
+    - {fileID: 8300000, guid: 13b9ee85e425b5443a6e6ff46a992c0d, type: 3}
+    volume: 0.7
+    pitch: {x: 0.96, y: 1.04}
+    category: 1
+    spatial: 0
+    minInterval: 0.05
+    duckMusic: 0
+  - id: ui_key_down
+    clips:
+    - {fileID: 8300000, guid: b7144ec8f907af64280079cc74b95ed9, type: 3}
+    - {fileID: 8300000, guid: cc445e59a1b1f5742bdd2a4d8004520d, type: 3}
+    - {fileID: 8300000, guid: c41fa96473923f749a1754346e85ec16, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.05}
+    category: 1
+    spatial: 0
+    minInterval: 0.03
+    duckMusic: 0
+  - id: ui_key_up
+    clips:
+    - {fileID: 8300000, guid: 8f6dcf8de891f754cba13843bd9037b6, type: 3}
+    - {fileID: 8300000, guid: 5d5a91cab9cc212469809e21b5b281e5, type: 3}
+    volume: 0.55
+    pitch: {x: 0.95, y: 1.05}
+    category: 1
+    spatial: 0
+    minInterval: 0.03
+    duckMusic: 0
+  - id: ui_swap
+    clips:
+    - {fileID: 8300000, guid: a9d7fe4d48906bf4985c7d35c493d643, type: 3}
+    volume: 0.75
+    pitch: {x: 0.95, y: 1.05}
+    category: 1
+    spatial: 0
+    minInterval: 0.1
+    duckMusic: 0
+  - id: ui_reset
+    clips:
+    - {fileID: 8300000, guid: 811b16330c6a78940ac50c9ae2673da2, type: 3}
+    volume: 0.6
+    pitch: {x: 1, y: 1}
+    category: 1
+    spatial: 0
+    minInterval: 0.3
+    duckMusic: 0
+  - id: ui_open
+    clips:
+    - {fileID: 8300000, guid: 4154463abb950194ca0664c262b0b733, type: 3}
+    volume: 0.6
+    pitch: {x: 0.98, y: 1.02}
+    category: 1
+    spatial: 0
+    minInterval: 0.1
+    duckMusic: 0
+  - id: ui_close
+    clips:
+    - {fileID: 8300000, guid: ac85c9d2673167a438104dc44abdeaf5, type: 3}
+    volume: 0.6
+    pitch: {x: 0.98, y: 1.02}
+    category: 1
+    spatial: 0
+    minInterval: 0.1
+    duckMusic: 0
+  - id: ui_slider
+    clips:
+    - {fileID: 8300000, guid: 49ca790a5653a9446b86ec3d718564ef, type: 3}
+    - {fileID: 8300000, guid: 004d07de1dd07f948976c33259fa6275, type: 3}
+    - {fileID: 8300000, guid: d903ce1d41e34ec49a1695e82d7daddf, type: 3}
+    volume: 0.35
+    pitch: {x: 0.9, y: 1.2}
+    category: 1
+    spatial: 0
+    minInterval: 0.06
+    duckMusic: 0

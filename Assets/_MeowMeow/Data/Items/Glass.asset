@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cae2e8df2d49da049bac75dc5b0bf095, type: 3}
+  m_Name: Glass
+  m_EditorClassIdentifier: Assembly-CSharp::MeowMeow.ItemData
+  displayName: Glass
+  tint: {r: 0.7, g: 0.88, b: 1, a: 1}
+  value: 50
+  noiseRadius: 10
+  fragility: 0.95
+  destroyOnBreak: 1
+  breakSoundOverride: {fileID: 0}
+  breakVariants:
+  - {fileID: 8300000, guid: 73124788ba1e79c4e97f4a93ad75b031, type: 3}
+  - {fileID: 8300000, guid: 4f6031bef94253043965d8fa15083d86, type: 3}
+  - {fileID: 8300000, guid: 7cd4660ee46a14846940ec5223b92a48, type: 3}
+  - {fileID: 8300000, guid: 05f2621921cf0424eb181fe0a9fe9bfd, type: 3}
+  - {fileID: 8300000, guid: fed45b525fa0185438a195c3ca91daf8, type: 3}
+  - {fileID: 8300000, guid: 857a0d11f8cac5e40b793d52273ac37b, type: 3}
+  - {fileID: 8300000, guid: be449ad7a604c8446abab4dd428b78e0, type: 3}
+  soundVolume: 1
+  fxScale: 1

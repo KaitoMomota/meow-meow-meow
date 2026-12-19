@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cae2e8df2d49da049bac75dc5b0bf095, type: 3}
+  m_Name: Book
+  m_EditorClassIdentifier: Assembly-CSharp::MeowMeow.ItemData
+  displayName: Book
+  tint: {r: 0.65, g: 0.15, b: 0.15, a: 1}
+  value: 30
+  noiseRadius: 7
+  fragility: 0.8
+  destroyOnBreak: 0
+  breakSoundOverride: {fileID: 0}
+  breakVariants:
+  - {fileID: 8300000, guid: 1e0cf36a63ce0a349a849397c6da42ac, type: 3}
+  - {fileID: 8300000, guid: 52f26f94db84b4b4094e66629fcfe529, type: 3}
+  - {fileID: 8300000, guid: 52a757f6e12ba154482a24d0a25237df, type: 3}
+  - {fileID: 8300000, guid: 699f1067ff846fd4782b29a3336055d2, type: 3}
+  soundVolume: 1
+  fxScale: 1

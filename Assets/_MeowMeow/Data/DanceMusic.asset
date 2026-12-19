@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63c76ebe615be2a42b06ed4ea799c1c7, type: 3}
+  m_Name: DanceMusic
+  m_EditorClassIdentifier: Assembly-CSharp::MeowMeow.DanceMusic
+  tracks:
+  - {fileID: 8300000, guid: ead2ba8d41b76494c8b22b85715e098d, type: 3}
+  - {fileID: 8300000, guid: 6c98b5acfe86b1546ac1033b3593899d, type: 3}
+  - {fileID: 8300000, guid: 09c39580fb8b44e4993daf79b61cdf99, type: 3}
+  volume: 0.8
+  spatialBlend: 0.6
+  fadeTime: 0.3
+  noiseRadius: 12
+  noiseInterval: 1
